@@ -1,35 +1,11 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="fleydi — learn, experiment, understand" width="100%" />
+<img src="./assets/banner.svg" alt="fleydi, connected to the wired" width="100%" />
 
-  <br/>
+I'm a computer science student. I'm learning C# and C++ through coursework, and exploring Go for network programming. I'm also interested in machine learning and the mathematics behind it.
 
-  **Computer Science student**
+### Languages I'm learning
 
-  Interested in how software, networks and intelligent systems work under the hood.
-</div>
+<img src="https://skillicons.dev/icons?i=cs,cpp,go&amp;theme=dark" alt="C#, C++, Go" height="38" />
 
----
+### My development environment
 
-### Areas of interest
-
-- 🕸️ &nbsp; Computer networks & network programming
-- ⚙️ &nbsp; Systems & software engineering
-- 🧠 &nbsp; Machine learning & applied mathematics
-
-### Currently learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,cpp,go&amp;theme=dark" alt="C#, C++, Go" />
-</p>
-
-### Development environment
-
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,git,vscode,visualstudio&amp;theme=dark" alt="Linux, Git, VS Code, Visual Studio" />
-</p>
-
----
-
-<div align="center">
-  <sub>Stay curious. Keep learning.</sub>
-</div>
+<img src="https://skillicons.dev/icons?i=linux,git,vscode,visualstudio&amp;theme=dark" alt="Linux, Git, VS Code, Visual Studio" height="38" />
