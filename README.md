@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="fleydi — night skyline" width="100%" />
+  <img src="./assets/banner.svg" alt="fleydi." width="100%" />
 
   <br/>
 
